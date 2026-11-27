@@ -38,7 +38,7 @@ const Hero = () => {
                 viewBox="0 0 800 800"
                 className="size-full text-muted-foreground opacity-20"
               >
-                {Array.from(Array(720).keys()).map((dot, index, array) => {
+                {Array.from(Array(720).keys()).map((_dot, index, array) => {
                   const angle = 0.2 * index;
                   const scalar = 40 + index * (360 / array.length);
                   const x = Math.round(Math.cos(angle) * scalar);
